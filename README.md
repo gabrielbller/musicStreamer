@@ -112,6 +112,8 @@ Usuário ──HTTPS──► Azure Static Web Apps / App Service (Angular)
 - **Configuração e segredos (Key Vault).** A chave do JWT e a connection string saem do
   `appsettings.json` e passam para o **Azure Key Vault**, lidos via *Managed Identity*.
 
+Mais informações em `docs/AZURE.md`
+
 ---
 
 ## Referência de endpoints
