@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/out-tsc/
+
+# Arquivos duplicados criados por sincronização (iCloud/OneDrive)
+* 2.cs
+* 2.ts
+
+# OS
+.DS_Store
+Thumbs.db
